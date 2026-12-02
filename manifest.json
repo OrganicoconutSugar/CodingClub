@@ -1,0 +1,10 @@
+{
+  "name": "SaMa — SakuMahasiswa",
+  "short_name": "SaMa",
+  "description": "Aplikasi pengelolaan keuangan mahasiswa bijak: anggaran harian, analisis pengeluaran, tabungan pos impian, dan profil mahasiswa.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8f9ff",
+  "theme_color": "#3525cd",
+  "lang": "id"
+}

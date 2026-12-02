@@ -1,0 +1,10 @@
+{
+  "name": "sama-sakumahasiswa",
+  "version": "2.4.1",
+  "description": "SaMa — SakuMahasiswa: Aplikasi Keuangan Mahasiswa Bijak",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "start": "python3 -m http.server 3000"
+  }
+}
